@@ -14,7 +14,6 @@ This wiki provides comprehensive guides, technical details, and resources for us
 - [Model Training & Evaluation](Model-Training-&-Evaluation)
 - [API Reference](API-Reference)
 - [Contributing](Contributing)
-- [FAQ](FAQ)
 - [License](License)
 
 ---
